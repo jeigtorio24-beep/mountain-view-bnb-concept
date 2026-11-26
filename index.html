@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="en-IE" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Mourne View B&amp;B · Farmhouse B&amp;B, Carlingford (concept)</title>
+<meta name="description" content="Concept redesign: a farmhouse B&amp;B at the foot of Slieve Foye, just outside Carlingford on the Cooley Peninsula, Co. Louth.">
+<meta name="theme-color" content="#fbf6ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23fbf6ea'/%3E%3Ccircle cx='16' cy='17' r='7' fill='%23f5b316'/%3E%3Cpath d='M2 26 10 17l5 5 6-8 9 12z' fill='%235e7aa0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?'':' motion');</script>
+<style>
+html,body{background:#fbf6ea;color:#26324a}
+:root{
+  --cream:#fbf6ea; --paper:#f3ead3; --paper-2:#ece1c4;
+  --ink:#26324a; --ink-80:rgba(38,50,74,.84); --ink-60:rgba(38,50,74,.68); --ink-40:rgba(38,50,74,.42);
+  --line:rgba(38,50,74,.14);
+  --dawn:#c9d4e6; --mist:#e7ecf3; --fog:#9fb0c8; --slate:#5e7aa0; --slate-d:#3d5478;
+  --meadow:#7fa857; --meadow-d:#4f7a3a; --hedge:#3d6438;
+  --yolk:#f5b316; --yolk-d:#b97f00; --yolk-soft:#fde7a6;
+  --r:14px; --hh:92px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --f-d:"Fraunces",Georgia,"Times New Roman",serif; --f-b:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;font:400 17px/1.6 var(--f-b);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yolk-d);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--f-d);font-variation-settings:"SOFT" 100,"WONK" 0;font-weight:600;letter-spacing:-.02em;line-height:1.04;margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 12.5px/1 var(--f-b);letter-spacing:.14em;text-transform:uppercase;color:var(--slate-d)}
+.eyebrow::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--yolk);box-shadow:0 0 0 3px var(--yolk-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--ink);background:transparent;font:600 15.5px/1 var(--f-b);text-decoration:none;transition:transform .2s var(--ease),background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-yolk{background:var(--yolk);border-color:var(--yolk);color:#2a2410;box-shadow:0 3px 0 var(--yolk-d)}
+.btn-yolk:hover{box-shadow:0 5px 0 var(--yolk-d)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-sm{min-height:40px;padding:0 14px;font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font:600 12px/1 var(--f-b);letter-spacing:.04em}
+.chip-rec{background:#e3eed6;color:#3b5d27}
+.chip-sample{background:transparent;color:var(--yolk-d);border:1.5px dashed var(--yolk-d)}
+.paper{background:var(--cream);border-radius:var(--r);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 2px 0 rgba(38,50,74,.06),0 18px 40px -18px rgba(38,50,74,.35)}
+
+/* ribbon + header */
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--yolk);z-index:80}
+.ribbon{background:var(--ink);color:var(--cream);font:500 12.5px/1.3 var(--f-b);text-align:center;padding:7px 12px;letter-spacing:.01em}
+header.top{position:sticky;top:0;z-index:60;background:rgba(251,246,234,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.top .bar{display:flex;align-items:center;gap:22px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 21px/1 var(--f-d);font-variation-settings:"SOFT" 100;letter-spacing:-.01em;white-space:nowrap}
+.brand svg{width:34px;height:34px}
+.amp{font-family:var(--f-b);font-weight:500;font-size:.92em;margin:0 .02em}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{padding:9px 12px;border-radius:999px;text-decoration:none;font:500 15px/1 var(--f-b);color:var(--ink-80);transition:background .2s}
+.nav a:hover{background:var(--paper)}
+.top .call{margin-left:6px}
+.menu-btn{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--cream);align-items:center;justify-content:center}
+.menu-btn svg{width:22px;height:22px}
+@media (max-width:900px){
+  .nav{display:none;position:absolute;left:12px;right:12px;top:calc(100% + 8px);flex-direction:column;background:var(--cream);border-radius:16px;padding:10px;box-shadow:0 24px 50px -20px rgba(38,50,74,.5);border:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{padding:14px 14px;font-size:17px}
+  .menu-btn{display:inline-flex}
+  .top .call{display:none}
+}
+
+/* ============ STAGE ============ */
+.stage{position:relative;background:#fcf5e3}
+.pin{position:relative;overflow:hidden}
+.scene{position:relative;height:calc(100svh - var(--hh));min-height:560px;overflow:hidden;background:#dfe7f1}
+.js.motion .stage{height:270vh}
+.js.motion .pin{position:sticky;top:var(--hh);height:calc(100svh - var(--hh));min-height:560px}
+.js.motion .scene{position:absolute;inset:0;height:auto;min-height:0;will-change:transform;transform-origin:50% 100%}
+.sky,.L,.mists,.grain{position:absolute;left:0;width:100%;top:-6%;height:112%}
+.sky{top:0;height:100%}
+.glow{position:absolute;left:20%;width:80%;top:28%;height:40%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,170,.85),rgba(250,196,160,.35) 55%,rgba(250,196,160,0));pointer-events:none;will-change:opacity}
+.js:not(.motion) .glow,.no-js .glow{opacity:0}
+.sky-day{background:linear-gradient(#86acd8 0%,#b9d2ea 40%,#e6eff6 60%,#f8f3e3 74%)}
+.sky-dawn{background:linear-gradient(#66769a 0%,#98a3bf 36%,#d6c5c8 58%,#f1d6c2 72%)}
+.js .glow{position:absolute;left:20%;width:80%;top:28%;height:40%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,170,.85),rgba(250,196,160,.35) 55%,rgba(250,196,160,0));pointer-events:none;will-change:opacity}
+.js:not(.motion) .glow,.no-js .glow{opacity:0}
+.sky-day{opacity:0}
+.L{will-change:transform,opacity;pointer-events:none}
+.L.cut{filter:drop-shadow(0 -1.5px 0 rgba(255,255,255,.45)) drop-shadow(0 10px 12px rgba(30,40,64,.22))}
+.mists{pointer-events:none;will-change:transform,opacity}
+.mist{position:absolute;left:-30%;width:160%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.65) 45%,rgba(255,255,255,0));}
+.m1{top:55%;height:9%;animation:drift 22s ease-in-out infinite alternate}
+.m2{top:60.5%;height:8%;left:-45%;animation:drift 28s ease-in-out infinite alternate-reverse;opacity:.9}
+.m3{top:64%;height:10%;animation:drift 34s ease-in-out infinite alternate;opacity:.8}
+.m4{top:52%;height:6%;left:-10%;width:120%;opacity:.7;animation:drift 26s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateX(-4%)}to{transform:translateX(5%)}}
+.no-js .mists,.js:not(.motion) .mists{display:none}
+.birds{position:absolute;left:0;top:20%;width:clamp(70px,8vw,120px);opacity:0;pointer-events:none}
+.js.motion .birds{animation:fly 26s linear infinite}
+@keyframes fly{0%{transform:translate(-20vw,4vh)}100%{transform:translate(120vw,-6vh)}}
+.grain{top:0;height:100%;opacity:.14;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .15 0 0 0 0 .2 0 0 0 0 .3 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.hero-card{position:absolute;z-index:5;left:max(20px,5vw);top:clamp(22px,7vh,80px);width:min(540px,calc(100% - 40px));padding:clamp(22px,3vw,36px);will-change:transform,opacity}
+.hero-card::after{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(38,50,74,.14);border-radius:9px;pointer-events:none}
+.hero-card h1{font-size:clamp(40px,5.3vw,74px);margin:16px 0 14px;letter-spacing:-.03em}
+.hero-card h1 em{font-style:italic;font-weight:500;color:var(--slate-d)}
+.hero-card p{margin:0 0 20px;color:var(--ink-80);font-size:clamp(16px,1.25vw,18px);max-width:44ch}
+.hero-card .row{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
+.hero-card .note{margin:14px 0 0;font-size:14px;color:var(--ink-60)}
+.hero-card .note a{font-weight:600;color:var(--ink);text-decoration-color:var(--yolk);text-decoration-thickness:2px;text-underline-offset:3px}
+.js.motion .hero-card>*{opacity:0;transform:translateY(14px);animation:rise .9s var(--ease) forwards}
+.js.motion .hero-card>*:nth-child(2){animation-delay:.12s}.js.motion .hero-card>*:nth-child(3){animation-delay:.24s}.js.motion .hero-card>*:nth-child(4){animation-delay:.36s}.js.motion .hero-card>*:nth-child(5){animation-delay:.46s}
+@keyframes rise{to{opacity:1;transform:none}}
+.stage-tag{position:absolute;z-index:6;left:max(16px,2vw);bottom:16px;background:rgba(251,246,234,.92);color:var(--ink-80);font:600 12px/1 var(--f-b);padding:7px 11px;border-radius:999px;letter-spacing:.02em}
+.caption{position:absolute;z-index:5;left:50%;bottom:clamp(56px,10vh,110px);transform:translateX(-50%);width:min(560px,calc(100% - 40px));text-align:center;padding:16px 22px;opacity:0;pointer-events:none}
+.caption q{font:500 italic clamp(19px,2vw,26px)/1.25 var(--f-d);font-variation-settings:"SOFT" 100;quotes:"\201C" "\201D"}
+.caption small{display:block;margin-top:6px;font:500 13px/1.3 var(--f-b);color:var(--ink-60)}
+.no-js .caption,.js:not(.motion) .caption{display:none}
+.track{position:absolute;z-index:6;right:max(16px,2vw);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;background:rgba(251,246,234,.9);padding:14px 14px;border-radius:999px}
+.track span{display:flex;align-items:center;gap:10px;font:600 12px/1 var(--f-b);color:var(--ink-40);transition:color .3s;white-space:nowrap}
+.track span i{width:10px;height:10px;border-radius:50%;border:2px solid currentColor;transition:background .3s,transform .3s}
+.track span.on{color:var(--ink)}
+.track span.on i{background:var(--yolk);border-color:var(--yolk-d);transform:scale(1.25)}
+.no-js .track,.js:not(.motion) .track{display:none}
+.hint{position:absolute;z-index:5;left:50%;bottom:18px;transform:translateX(-50%);font:600 13px/1 var(--f-b);color:var(--ink);background:rgba(251,246,234,.92);padding:9px 14px;border-radius:999px;display:flex;gap:8px;align-items:center}
+.hint svg{width:16px;height:16px;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(3px)}}
+.no-js .hint,.js:not(.motion) .hint{display:none}
+
+/* ============ TABLE ============ */
+.table{position:relative;background-color:#fcf5e3;
+  background-image:linear-gradient(90deg,rgba(94,128,176,.13) 50%,transparent 50%),linear-gradient(rgba(94,128,176,.13) 50%,transparent 50%);
+  background-size:56px 56px;padding:28px 0 36px}
+.table::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(255,250,238,.35) 30%,rgba(38,50,74,.08));pointer-events:none}
+.js.motion .table{position:absolute;inset:0;padding:clamp(14px,2.6vh,28px) 0 14px;transform:translateY(100%);transform-origin:50% 0;will-change:transform}
+.t-in{position:relative;height:100%;display:grid;grid-template-columns:1fr 340px;grid-template-rows:auto 1fr;gap:12px 28px}
+.t-head{grid-column:1/-1;display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.t-head h2{font-size:clamp(30px,3.6vw,50px)}
+.t-head p{margin:6px 0 0;color:var(--ink-80);max-width:52ch}
+.t-head .chip{background:var(--cream)}
+.board-wrap{position:relative;display:flex;align-items:center;justify-content:center;min-height:0}
+.board{--ar:1.55;position:relative;width:min(100%,calc((100svh - var(--hh) - 190px) * var(--ar)));aspect-ratio:var(--ar)}
+.js:not(.motion) .board,.no-js .board{width:min(100%,860px)}
+.dish{position:absolute;padding:0;border:0;background:none;border-radius:50%;transition:transform .35s var(--ease),filter .35s}
+.dish svg{width:100%;height:auto;filter:drop-shadow(0 10px 10px rgba(38,50,74,.22))}
+.dish:hover{transform:translateY(-4px) rotate(-1.5deg)}
+.dish:active{transform:scale(.97)}
+.dish[aria-pressed="true"] svg{filter:drop-shadow(0 0 0 var(--yolk)) drop-shadow(0 0 6px rgba(245,179,22,.9)) drop-shadow(0 12px 12px rgba(38,50,74,.25))}
+.dish .lbl{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font:600 12.5px/1 var(--f-b);background:var(--cream);padding:7px 11px;border-radius:999px;box-shadow:0 4px 10px -4px rgba(38,50,74,.35)}
+.dish .lbl.s{color:var(--yolk-d);outline:1.5px dashed var(--yolk-d);outline-offset:-4px}
+.dish .ping{position:absolute;right:8%;top:8%;width:14px;height:14px;border-radius:50%;background:var(--yolk);box-shadow:0 0 0 0 rgba(245,179,22,.7);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 14px rgba(245,179,22,0)}100%{box-shadow:0 0 0 0 rgba(245,179,22,0)}}
+.dish[aria-pressed="true"] .ping{display:none}
+.deco{position:absolute;pointer-events:none}
+.d-irish{left:6%;top:3%;width:38%}
+.d-cont{left:45%;top:31%;width:30%}
+.d-cup{left:76%;top:2%;width:19%}
+.d-menu{left:81%;top:44%;width:14%;border-radius:8px}
+.d-jug{left:28%;top:68%;width:15%}
+.k-cutlery{left:0;top:14%;width:5%}
+.k-napkin{left:50%;top:3%;width:15%}
+.illus{position:absolute;left:0;bottom:-2px;font:600 11.5px/1 var(--f-b);color:var(--ink-60);background:rgba(251,246,234,.85);padding:6px 9px;border-radius:999px}
+.note{position:relative}
+.bnote{align-self:center;padding:22px 22px 18px;min-height:250px;display:flex;flex-direction:column}
+.bnote h3{font-size:26px;margin:12px 0 8px}
+.bnote p{margin:0 0 10px;color:var(--ink-80);font-size:16px}
+.bnote .foot{margin-top:auto;display:flex;gap:8px;align-items:center;justify-content:space-between;padding-top:10px;border-top:1px dashed var(--line)}
+.bnote .count{font:600 12px/1 var(--f-b);color:var(--ink-60)}
+.bnote .x{display:none}
+.notes-list{display:none}
+.no-js .notes-list{display:block;grid-column:1/-1}
+.no-js .bnote{display:none}
+.notes-list dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0}
+.notes-list dl>div{background:var(--cream);border-radius:12px;padding:14px 16px}
+.notes-list dt{font:600 17px/1.2 var(--f-d)}
+.notes-list dd{margin:6px 0 0;color:var(--ink-80);font-size:15px}
+@media (max-width:820px){
+  .t-in{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .t-head p{font-size:15px}
+  .board{--ar:.92;width:min(100%,calc((100svh - var(--hh) - 250px) * var(--ar)))}
+  .d-irish{left:1%;top:2%;width:56%}
+  .d-cont{left:50%;top:38%;width:47%}
+  .d-cup{left:64%;top:3%;width:31%}
+  .d-cont{left:50%;top:33%;width:47%}
+  .d-menu{left:3%;top:56%;width:23%}
+  .d-jug{left:33%;top:76%;width:20%}
+  .k-cutlery{display:none}
+  .k-napkin{left:52%;top:26%;width:13%;display:none}
+  .bnote{position:absolute;left:0;right:0;top:-4px;min-height:0;z-index:8;transform:translateY(-140%);opacity:0;transition:transform .45s var(--ease),opacity .3s;padding:14px 18px 12px}
+  .bnote.show{transform:none;opacity:1}
+  .bnote h3{font-size:22px;margin:8px 0 6px}
+  .bnote p{font-size:15px;margin-bottom:6px;padding-right:20px}
+  .bnote .x{display:inline-flex;position:absolute;right:10px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:var(--paper);align-items:center;justify-content:center}
+  .js:not(.motion) .bnote{position:relative;bottom:auto;transform:none;margin-top:10px}
+  .dish .lbl{font-size:11.5px;padding:6px 9px}
+  .illus{bottom:auto;top:-4px;left:auto;right:0}
+}
+
+/* ============ SECTIONS ============ */
+section.sec{padding:clamp(72px,10vw,128px) 0;position:relative}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(30px,4vw,52px);max-width:760px}
+.sec-head h2{font-size:clamp(36px,4.8vw,66px)}
+.sec-head p{margin:0;color:var(--ink-80);font-size:18px;max-width:58ch}
+
+/* The place */
+.place{background:linear-gradient(#f8f1df,#fbf6ea 30%)}
+.quote{font:500 clamp(26px,3.3vw,44px)/1.18 var(--f-d);font-variation-settings:"SOFT" 100;letter-spacing:-.015em;margin:0 0 10px;max-width:24ch}
+.quote::before{content:"\201C";color:var(--yolk);margin-right:2px}
+.quote::after{content:"\201D";color:var(--yolk)}
+.place-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.facts{display:grid;gap:12px;margin-top:28px}
+.fact{display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:center;padding:16px 18px}
+.fact .ic{width:54px;height:54px;border-radius:50%;background:var(--mist);display:grid;place-items:center}
+.fact .ic svg{width:28px;height:28px}
+.fact b{display:block;font:600 19px/1.2 var(--f-d);font-variation-settings:"SOFT" 100}
+.fact span{font-size:15px;color:var(--ink-60)}
+.gal{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:clamp(150px,15vw,210px);gap:12px}
+.gal button{position:relative;padding:0;border:0;border-radius:12px;overflow:hidden;background:var(--paper)}
+.gal button:nth-child(1){grid-row:span 2}
+.gal button:nth-child(4){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.gal button:hover img{transform:scale(1.04)}
+.gal figcaption,.gal .cap{position:absolute;left:8px;bottom:8px;font:600 11.5px/1 var(--f-b);background:rgba(251,246,234,.92);padding:6px 9px;border-radius:999px}
+.gal-note{margin:10px 0 0;font-size:13.5px;color:var(--ink-60)}
+
+/* Chart */
+.todo{background:var(--mist)}
+.todo::before{content:"";position:absolute;left:0;right:0;top:-1px;height:60px;background:linear-gradient(var(--cream),rgba(231,236,243,0))}
+.chart-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+.chart{position:relative;width:min(100%,600px);aspect-ratio:1;margin-inline:auto}
+.chart>svg{width:100%;height:100%}
+.pt{position:absolute;transform:translate(-50%,-50%);border:0;padding:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .25s var(--ease)}
+.pt:hover{transform:translate(-50%,-50%) scale(1.06)}
+.pt .disc{width:clamp(54px,9vw,72px);height:clamp(54px,9vw,72px);border-radius:50%;background:var(--cream);display:grid;place-items:center;box-shadow:0 2px 0 rgba(38,50,74,.08),0 12px 20px -10px rgba(38,50,74,.45);transition:background .25s,box-shadow .25s}
+.pt .disc svg{width:55%;height:55%}
+.pt .nm{font:600 13px/1.15 var(--f-b);background:rgba(251,246,234,.95);padding:5px 9px;border-radius:999px;text-align:center;max-width:140px}
+.pt.town .disc{width:auto;height:auto;border-radius:999px;padding:9px 14px;font:600 15px/1 var(--f-d);font-variation-settings:"SOFT" 100}
+.pt[aria-pressed="true"] .disc{background:var(--yolk);box-shadow:0 0 0 4px var(--yolk-soft),0 12px 20px -10px rgba(38,50,74,.45)}
+@media (max-width:640px){.pt .disc{width:46px;height:46px}.pt .nm{font-size:11px;padding:4px 7px;max-width:96px}.pt.town .disc{padding:7px 10px;font-size:13px}.pt{gap:3px}}
+.chart-note{text-align:center;font-size:13px;color:var(--ink-60);margin:12px 0 0}
+.cdetail{padding:clamp(22px,3vw,34px)}
+.cdetail .big{width:64px;height:64px;border-radius:50%;background:var(--yolk-soft);display:grid;place-items:center;margin-bottom:16px}
+.cdetail .big svg{width:34px;height:34px}
+.cdetail h3{font-size:clamp(28px,3vw,38px);margin:0 0 10px}
+.cdetail p{margin:0 0 18px;color:var(--ink-80)}
+.cdetail .kind{margin-bottom:12px}
+.cdetail .row{display:flex;gap:10px;flex-wrap:wrap}
+.cl-list{display:none}
+.no-js .cl-list{display:block}
+.no-js .cdetail{display:none}
+.no-js .pt{pointer-events:none}
+
+/* Plan */
+.plan-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(22px,3.5vw,48px);align-items:start}
+.calls{display:grid;gap:12px}
+.callcard{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:18px 20px}
+.callcard .k{font:600 12px/1 var(--f-b);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60)}
+.callcard .v{font:600 clamp(20px,2.2vw,26px)/1.15 var(--f-d);font-variation-settings:"SOFT" 100;text-decoration:none;grid-column:1;word-break:break-word}
+.callcard .v.e{font-size:clamp(16px,1.6vw,19px)}
+.callcard .acts{grid-row:1/3;grid-column:2;display:flex;gap:8px}
+.callcard.main{background:var(--yolk);box-shadow:0 4px 0 var(--yolk-d),0 18px 40px -18px rgba(38,50,74,.35)}
+.callcard.main .k{color:rgba(42,36,16,.75)}
+.copy{min-height:40px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--cream);font:600 13px/1 var(--f-b)}
+.copy.done{background:var(--meadow-d);color:#fff;border-color:var(--meadow-d)}
+.calls .lead{font:500 19px/1.4 var(--f-d);font-variation-settings:"SOFT" 100;margin:0 0 4px}
+.helper{padding:clamp(20px,3vw,34px)}
+.steps{display:flex;gap:6px;margin-bottom:18px}
+.steps i{flex:1;height:5px;border-radius:9px;background:var(--line);transition:background .3s}
+.steps i.on{background:var(--yolk)}
+.step h3{font-size:clamp(24px,2.6vw,32px);margin:0 0 14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:46px;min-width:56px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font:600 15.5px/1 var(--f-b);transition:background .2s,border-color .2s,transform .15s}
+.opt:hover{border-color:var(--ink-40)}
+.opt:active{transform:scale(.97)}
+.opt[aria-pressed="true"]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.opts.months .opt{min-width:62px}
+.step-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+.link-btn{border:0;background:none;font:600 14.5px/1 var(--f-b);text-decoration:underline;text-underline-offset:3px;padding:12px 4px;color:var(--ink-80)}
+.msg{white-space:pre-wrap;background:#fff;border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;font:400 15px/1.55 var(--f-b);margin:0 0 14px;max-height:260px;overflow:auto}
+.result .row{display:flex;flex-wrap:wrap;gap:10px}
+.small{font-size:13.5px;color:var(--ink-60);margin:12px 0 0}
+.helper-fallback{display:none}
+.no-js .helper-fallback{display:block}
+.no-js .helper-ui{display:none}
+
+/* Map */
+.find{background:linear-gradient(var(--cream),#f3ead3)}
+.find-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(22px,4vw,56px);align-items:stretch}
+.addr{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:16px}
+.addr address{font:500 clamp(20px,2vw,24px)/1.35 var(--f-d);font-variation-settings:"SOFT" 100;font-style:normal}
+.addr ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--ink-80)}
+.addr li{display:flex;gap:10px;align-items:baseline}
+.addr li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--yolk);transform:translateY(-2px)}
+.addr .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.mapbox{position:relative;min-height:420px;border-radius:var(--r);overflow:hidden;background:#dfe7f1}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-cover{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.map-cover svg.bgsvg{position:absolute;inset:0;width:100%;height:100%}
+.map-cover .inner{position:relative;display:grid;gap:12px;justify-items:center;background:rgba(251,246,234,.95);padding:22px 24px;border-radius:14px;box-shadow:0 18px 40px -18px rgba(38,50,74,.4)}
+.map-cover p{margin:0;font-size:14px;color:var(--ink-60);max-width:34ch}
+
+/* FAQ */
+.faq-list{display:grid;gap:10px;max-width:860px}
+details.q{background:var(--cream);border-radius:12px;border:1px solid var(--line)}
+details.q summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font:600 clamp(18px,1.8vw,21px)/1.3 var(--f-d);font-variation-settings:"SOFT" 100;position:relative}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"";position:absolute;right:20px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:var(--yolk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 5v10M5 10h10' stroke='%232a2410' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .3s var(--ease)}
+details.q[open] summary::after{transform:rotate(45deg)}
+details.q .a{padding:0 20px 18px;color:var(--ink-80)}
+details.q .a p{margin:0}
+
+/* Footer */
+footer{background:var(--ink);color:var(--cream);padding:56px 0 44px}
+@media (max-width:820px){footer{padding-bottom:calc(40px + 70px)}}
+footer .fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+footer h2{font-size:30px;margin-bottom:10px}
+footer p,footer li{color:rgba(251,246,234,.78);font-size:15px;margin:0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:var(--cream);text-decoration-color:var(--yolk);text-underline-offset:3px}
+footer .legal{border-top:1px solid rgba(251,246,234,.16);margin-top:36px;padding-top:20px;font-size:13.5px;color:rgba(251,246,234,.7);display:grid;gap:6px}
+
+/* smart bar */
+.sbar{position:fixed;z-index:70;left:0;right:0;bottom:0;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(251,246,234,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sbar a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:12px;text-decoration:none;font:600 15px/1 var(--f-b);border:1.5px solid var(--line);background:#fff}
+.sbar a.c{flex:1.4;background:var(--yolk);border-color:var(--yolk);color:#2a2410}
+.sbar svg{width:18px;height:18px}
+.pill{position:fixed;z-index:70;right:22px;bottom:22px;display:flex;gap:6px;padding:6px;border-radius:999px;background:var(--ink);box-shadow:0 18px 40px -14px rgba(38,50,74,.6);transform:translateY(140%);transition:transform .45s var(--ease)}
+.pill.show{transform:none}
+.pill a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;color:var(--cream);text-decoration:none;font:600 14.5px/1 var(--f-b)}
+.pill a.c{background:var(--yolk);color:#2a2410}
+.pill svg{width:17px;height:17px}
+@media (max-width:820px){
+  .sbar{display:flex}
+  .pill{display:none}
+  .place-grid,.chart-grid,.plan-grid,.find-grid{grid-template-columns:1fr}
+  footer .fgrid{grid-template-columns:1fr}
+  .mapbox{min-height:340px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .ribbon{font-size:11.5px;padding:6px 10px}
+  .top .bar{height:56px}
+  .brand{font-size:19px}
+  .brand svg{width:30px;height:30px}
+  .hero-card{left:12px;right:12px;width:auto;top:12px;padding:18px 18px 16px}
+  .hero-card h1{font-size:clamp(34px,10vw,44px);margin:12px 0 10px}
+  .hero-card p{font-size:15.5px;margin-bottom:14px}
+  .hero-card .note{display:none}
+  .hero-card .btn{min-height:46px;padding:0 16px;font-size:15px}
+  .track{top:auto;bottom:74px;right:50%;transform:translateX(50%);flex-direction:row;padding:9px 12px;gap:12px}
+  .track span{font-size:11px;gap:6px}
+  .stage-tag{bottom:auto;top:auto;left:12px;bottom:calc(74px + 44px)}
+  .js.motion .stage-tag{bottom:126px}
+  .caption{bottom:170px}
+  .hint{bottom:80px;display:none}
+  .gal{grid-auto-rows:150px}
+  .callcard{grid-template-columns:1fr;padding:16px}
+  .callcard .acts{grid-row:auto;grid-column:1;margin-top:8px}
+  .callcard .acts .btn{flex:1}
+  .t-head h2{font-size:28px}
+}
+@media (max-width:820px){
+  .js.motion .pin{height:calc(100svh - var(--hh) - 64px - env(safe-area-inset-bottom));min-height:520px}
+  .scene{height:calc(100svh - var(--hh) - 64px);min-height:520px}
+}
+@media (max-width:640px){ .js:not(.motion) .stage-tag{bottom:16px} .js.motion .stage-tag{bottom:56px} .track{bottom:12px} .caption{bottom:104px} }
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="ribbon">Concept redesign by Jeig Torio · not the business's official website</div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Mourne View B&amp;B, back to top">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#e7ecf3"/><circle cx="20" cy="14" r="5.5" fill="#f5b316"/><path d="M1.5 22 8 15l4 4 6-7 8 8 6.5-2V22a16 16 0 0 1-31 0z" fill="#5e7aa0"/><path d="M2.6 24.5C8 23 14 24 20 23.6s9-1.6 11.4-1.2A16 16 0 0 1 2.6 24.5z" fill="#7fa857"/></svg>
+      <span>Mourne View B<span class="amp">&amp;</span>B</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#breakfast">Breakfast</a>
+      <a href="#place">The place</a>
+      <a href="#todo">Things to do</a>
+      <a href="#plan">Plan a stay</a>
+      <a href="#find">Find us</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn-yolk btn-sm call" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call to book</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ===================== STAGE: paper-cut morning, then breakfast ===================== -->
+<section class="stage" id="stage" aria-label="Mourne View B&amp;B: illustration of the morning, then breakfast">
+ <div class="pin">
+  <div class="scene" id="scene">
+    <div class="sky sky-dawn" aria-hidden="true"></div>
+    <div class="sky sky-day" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+
+    <!-- sun -->
+    <svg class="L sun" data-d="0" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="905" cy="330" r="150" fill="#fff3c9" opacity=".45"/>
+      <circle cx="905" cy="330" r="92" fill="#ffe28a" opacity=".55"/>
+      <circle cx="905" cy="330" r="50" fill="#f5b316"/>
+    </svg>
+    <!-- clouds -->
+    <svg class="L cut" data-d="-.02" data-x="-3" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#a9b1c9" fill="#fffaf0" d="M560 190c6-22 34-30 50-16 10-26 52-28 62 0 22-6 38 10 30 26H548c-8-4-4-12 12-10z"/>
+      <path data-dawn="#b3b9cd" fill="#fffaf0" d="M1100 240c8-26 44-32 60-12 14-30 66-30 76 4 26-6 44 14 32 30h-186c-10-6-6-24 18-22z"/>
+      <path data-dawn="#a9b1c9" fill="#fbf4e4" d="M220 300c6-18 30-22 42-10 10-20 44-20 50 4 18-2 28 10 22 20H208c-6-4-2-14 12-14z"/>
+    </svg>
+    <!-- far Mournes -->
+    <svg class="L cut" data-d=".04" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#8790ad" fill="#a9bcd6" d="M0 640V520c80-20 140-50 210-40 60 8 90-30 150-40 70-12 110 30 180 22 70-8 110-62 180-70 70-8 110 38 180 44 60 5 100-26 160-32 70-7 120 36 190 42 70 6 120-26 190-21 70 5 120 35 160 45v170z"/>
+    </svg>
+    <!-- near Mourne ridge -->
+    <svg class="L cut" data-d=".07" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#6b7594" fill="#86a0c4" d="M0 650V566c70-15 120-40 190-32 70 8 110-23 190-28 70-4 120 40 200 32 60-6 120-52 190-56 70-4 120 39 190 44 70 5 120-30 200-32 80-2 130 40 210 42 80 2 150-25 230-18v132z"/>
+      <path data-dawn="#7b84a1" fill="#9db3d2" d="M640 520c40-30 80-44 130-46 40 6 70 22 100 40-40-8-80-18-120-14-40 4-70 16-110 20z" opacity=".7"/>
+    </svg>
+    <!-- far shore -->
+    <svg class="L cut" data-d=".1" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#5d6880" fill="#7f9e79" d="M0 660V604c120-10 240 6 360-2 140-8 260 8 400 0 140-8 260 10 400 2 140-8 300 8 440 0v56z"/>
+      <path data-dawn="#545e75" fill="#6f8f6a" d="M0 612c60-8 110-2 160-6M1200 606c80-6 160 2 240-4" stroke-width="10" stroke-linecap="round" stroke-dasharray=".1 14" fill="none" stroke="#5d7d58" data-dawn-s="#4e5870"/>
+    </svg>
+    <!-- lough -->
+    <svg class="L" data-d=".13" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect data-dawn="#949fb8" fill="#a8cbe1" x="0" y="620" width="1600" height="260"/>
+      <path data-dawn="#a7b0c6" fill="none" stroke="#c9e0ee" stroke-width="3" stroke-linecap="round" d="M120 660h180M420 690h240M980 672h200M1280 700h170M260 730h150M700 744h220M1120 736h140" data-dawn-s="#a7b0c6"/>
+      <g data-dawn="none"><ellipse cx="905" cy="650" rx="90" ry="7" fill="#f8cf55" opacity=".9"/><ellipse cx="905" cy="672" rx="60" ry="5" fill="#f8cf55" opacity=".7"/><ellipse cx="905" cy="694" rx="36" ry="4" fill="#f8cf55" opacity=".55"/></g>
+    </svg>
+    <!-- mist -->
+    <div class="mists" aria-hidden="true"><div class="mist m4"></div><div class="mist m1"></div><div class="mist m2"></div><div class="mist m3"></div></div>
+    <!-- Slieve Foye shoulder (left) -->
+    <svg class="L cut" data-d=".22" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#56647a" fill="#5f8a52" d="M0 250c50-14 96-6 150 24 70 40 130 120 210 200 70 70 140 140 220 200 50 38 100 70 150 100L0 860z"/>
+      <path data-dawn="#64718a" fill="#78a161" d="M0 330c40 0 80 20 120 60 50 50 90 120 150 180 40 40 80 70 120 96L0 700z" opacity=".55"/>
+    </svg>
+    <!-- mid fields + hedgerows -->
+    <svg class="L cut" data-d=".45" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#6b7d76" fill="#98bd68" d="M0 900V770c150-22 300-14 450-2 150 12 250-20 400-24 150-4 300 24 450 16 120-6 220-22 300-26v166z"/>
+      <path data-dawn="#627370" fill="#86ad5a" d="M560 790c120-20 260-30 400-26 120 4 220 26 340 20v110H560z" opacity=".8"/>
+      <g fill="none" stroke-linecap="round" stroke-width="20" stroke-dasharray=".1 17">
+        <path data-dawn-s="#4c5b5e" stroke="#4f7a3a" d="M0 778c150-20 300-12 450 0 150 12 250-20 400-24 150-4 300 24 450 16 120-6 220-22 300-26"/>
+        <path data-dawn-s="#4c5b5e" stroke="#4f7a3a" d="M560 792c40 30 60 60 70 110M1040 770c-30 40-40 80-36 130M300 776c20 40 30 80 26 124"/>
+      </g>
+      <g>
+        <rect data-dawn="#3b3f45" fill="#6b5640" x="1236" y="726" width="8" height="34"/><circle data-dawn="#4c5b5e" fill="#4f7a3a" cx="1240" cy="716" r="28"/>
+        <rect data-dawn="#3b3f45" fill="#6b5640" x="402" y="740" width="7" height="28"/><circle data-dawn="#4c5b5e" fill="#57843f" cx="405" cy="732" r="22"/>
+        <rect data-dawn="#3b3f45" fill="#6b5640" x="760" y="742" width="6" height="22"/><circle data-dawn="#4c5b5e" fill="#4f7a3a" cx="763" cy="736" r="17"/>
+      </g>
+    </svg>
+    <!-- foreground: field, stone wall, gate, hedge -->
+    <svg class="L cut" data-d=".9" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path data-dawn="#56685e" fill="#729c4a" d="M0 1000V880c160-22 320-30 520-16 200 14 360 36 560 20 180-14 340-38 520-34v150z"/>
+      <path data-dawn="#4e5d57" fill="none" stroke="#c4c0b2" data-dawn-s="#7c8088" stroke-width="22" stroke-linecap="round" stroke-dasharray="14 9" d="M0 888c160-22 320-30 520-16 160 11 300 28 460 24"/>
+      <g data-dawn-s="#5b5f66" stroke="#8a6a4a" stroke-width="9" stroke-linecap="round" fill="none">
+        <path d="M1010 840v70M1150 836v74M1010 852h140M1010 872h140M1010 892h140M1010 852l140 40"/>
+      </g>
+      <g>
+        <circle data-dawn="#45544c" fill="#3d6438" cx="1480" cy="840" r="70"/><circle data-dawn="#4a5a52" fill="#4a7340" cx="1400" cy="866" r="52"/><circle data-dawn="#45544c" fill="#3d6438" cx="1580" cy="820" r="80"/>
+        <circle data-dawn="#45544c" fill="#3d6438" cx="40" cy="880" r="66"/><circle data-dawn="#4a5a52" fill="#4a7340" cx="120" cy="904" r="46"/>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-width="4" data-dawn-s="#56665c" stroke="#5c8a3a">
+        <path d="M300 960l-6-24M310 960l4-26M320 960l12-20M760 950l-8-22M770 950l2-26M780 950l10-20M1260 960l-6-24M1270 960l4-26"/>
+      </g>
+    </svg>
+    <div class="birds" aria-hidden="true"><svg viewBox="0 0 120 40"><path d="M4 20q8-9 16 0q8-9 16 0M50 8q6-7 12 0q6-7 12 0M84 28q5-6 10 0q5-6 10 0" fill="none" stroke="#3d5478" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="hero-card paper">
+      <span class="eyebrow">Farmhouse B&amp;B · Carlingford</span>
+      <h1>Mornings at the foot of <em>Slieve&nbsp;Foye.</em></h1>
+      <p>Tucked away in the countryside, just outside the medieval village of Carlingford, with views of the Mourne Mountains and Carlingford Lough.</p>
+      <div class="row">
+        <a class="btn btn-yolk" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call to book</a>
+        <a class="btn" href="#plan">Plan a stay</a>
+      </div>
+      <p class="note">Bookings by telephone: <a href="tel:+353429373551">+353 (0) 42 9373551</a></p>
+    </div>
+
+    <div class="caption paper" aria-hidden="true"><q>Panoramic views of the Mourne Mountains and Carlingford Lough</q><small>From the B&amp;B's own description. Breakfast is next.</small></div>
+    <div class="track" aria-hidden="true"><span class="on"><i></i>First light</span><span><i></i>Clear morning</span><span><i></i>Breakfast</span></div>
+    <div class="hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Scroll: first light to breakfast</div>
+    <span class="stage-tag">Paper-cut illustration, not to scale</span>
+  </div>
+
+  <!-- breakfast table, seen from above -->
+  <div class="table" id="breakfast" aria-labelledby="bk-h">
+    <div class="wrap t-in">
+      <div class="t-head">
+        <div>
+          <span class="eyebrow">Breakfast</span>
+          <h2 id="bk-h" style="margin-top:10px">Irish or continental?</h2>
+          <p>A hearty Irish or continental breakfast. Tap a plate or cup to see more.</p>
+        </div>
+      </div>
+      <div class="board-wrap">
+        <div class="board" id="board">
+          <svg class="deco k-cutlery" viewBox="0 0 40 200" aria-hidden="true"><rect x="6" y="10" width="8" height="180" rx="4" fill="#c9ced8"/><path d="M26 10h2v50h2V10h2v50h2V10h2v60a5 5 0 0 1-4 5v115h-4V75a5 5 0 0 1-4-5z" fill="#c9ced8"/></svg>
+          <svg class="deco k-napkin" viewBox="0 0 160 120" aria-hidden="true"><path d="M10 20 150 10l-6 100L6 104z" fill="#f5c94a"/><path d="M10 20l70 46L150 10M6 104l74-38 64 44" fill="none" stroke="#d9a81f" stroke-width="3"/></svg>
+
+          <button class="dish d-irish" data-k="irish" aria-pressed="false">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#fffdf6" stroke="#ddd3bb" stroke-width="2"/><circle cx="100" cy="100" r="76" fill="none" stroke="#5e7aa0" stroke-width="2.5" stroke-dasharray="2 6" opacity=".5"/>
+              <path d="M58 58c14-16 42-12 50 4 10 6 10 24-2 32-12 10-36 12-48 0-12-10-12-28 0-36z" fill="#fff" stroke="#eee4cf" stroke-width="2"/><circle cx="80" cy="76" r="15" fill="#f5b316"/><circle cx="75" cy="71" r="4" fill="#ffe08a"/>
+              <rect x="112" y="58" width="56" height="17" rx="8.5" fill="#b5653a" transform="rotate(28 140 66)"/><rect x="106" y="84" width="56" height="17" rx="8.5" fill="#a65730" transform="rotate(28 134 92)"/>
+              <path d="M44 114c10-7 20 4 30-2s20 4 30-2l4 15c-10 6-20-4-30 2s-20-4-30 2z" fill="#d48a74" stroke="#b0634f" stroke-width="2"/>
+              <circle cx="138" cy="132" r="17" fill="#d9533b"/><circle cx="138" cy="132" r="9" fill="#ec8d70"/>
+              <circle cx="106" cy="152" r="11" fill="#8a6a4a"/><circle cx="106" cy="152" r="5" fill="#c9a882"/><circle cx="83" cy="148" r="9" fill="#7a5c40"/><circle cx="83" cy="148" r="4" fill="#c9a882"/>
+              <circle cx="58" cy="144" r="10" fill="#3d2c2a"/><circle cx="62" cy="160" r="8" fill="#efe3cf" stroke="#d8c7a8"/>
+            </svg>
+            <span class="ping" aria-hidden="true"></span><span class="lbl">Irish breakfast</span>
+          </button>
+          <button class="dish d-cont" data-k="cont" aria-pressed="false">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#fffdf6" stroke="#ddd3bb" stroke-width="2"/><circle cx="100" cy="100" r="76" fill="none" stroke="#5e7aa0" stroke-width="2.5" stroke-dasharray="2 6" opacity=".5"/>
+              <path d="M48 118c4-32 38-52 70-42 12 4 16 14 8 20-16-8-34-4-46 8s-16 28-22 30c-9 2-12-6-10-16z" fill="#d99a45" stroke="#b4762d" stroke-width="2"/><path d="M70 94l10 14M86 84l6 16M102 80l2 14" stroke="#b4762d" stroke-width="2" stroke-linecap="round"/>
+              <ellipse cx="130" cy="130" rx="27" ry="19" fill="#d6a663" stroke="#b98848" stroke-width="2"/><path d="M116 122l10 16M128 118l10 16M140 120l6 10" stroke="#b98848" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="72" cy="58" r="16" fill="#fff" stroke="#ddd3bb" stroke-width="2"/><circle cx="72" cy="58" r="11" fill="#b8323f"/>
+              <rect x="94" y="140" width="22" height="14" rx="5" fill="#f6e3a1" stroke="#e0c66f"/>
+              <circle cx="136" cy="70" r="7" fill="#c2304a"/><circle cx="146" cy="78" r="7" fill="#c2304a"/><circle cx="130" cy="82" r="6" fill="#d1405a"/><circle cx="148" cy="62" r="5" fill="#7a8f3c"/>
+            </svg>
+            <span class="ping" aria-hidden="true"></span><span class="lbl">Continental</span>
+          </button>
+          <button class="dish d-cup" data-k="cup" aria-pressed="false">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="94" cy="104" r="76" fill="#fffdf6" stroke="#ddd3bb" stroke-width="2"/><rect x="132" y="94" width="40" height="18" rx="9" fill="#fff" stroke="#ddd3bb" stroke-width="2"/><circle cx="94" cy="104" r="50" fill="#fff" stroke="#ddd3bb" stroke-width="2"/><circle cx="94" cy="104" r="40" fill="#a8703f"/><ellipse cx="80" cy="92" rx="14" ry="7" fill="#c48e5b" opacity=".7"/><path d="M40 160l40-30" stroke="#c9ced8" stroke-width="6" stroke-linecap="round"/></svg>
+            <span class="ping" aria-hidden="true"></span><span class="lbl s">Tea &amp; coffee · sample</span>
+          </button>
+          <button class="dish d-menu" data-k="menu" aria-pressed="false">
+            <svg viewBox="0 0 150 200" aria-hidden="true"><g transform="rotate(-5 75 100)"><rect x="12" y="10" width="126" height="180" rx="6" fill="#fffaf0" stroke="#ddd3bb" stroke-width="2"/><rect x="22" y="20" width="106" height="160" rx="3" fill="none" stroke="#5e7aa0" stroke-width="1.5" stroke-dasharray="3 4"/><text x="75" y="58" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="19" fill="#26324a">Breakfast</text><text x="75" y="80" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="17" fill="#3d5478">Menu</text><path d="M40 104h70M40 120h56M40 136h66M40 152h48" stroke="#c9cbc4" stroke-width="4" stroke-linecap="round"/></g></svg>
+            <span class="ping" aria-hidden="true"></span><span class="lbl s">Menu · sample</span>
+          </button>
+          <button class="dish d-jug" data-k="jug" aria-pressed="false">
+            <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="104" r="62" fill="#fff" stroke="#ddd3bb" stroke-width="2"/><circle cx="100" cy="100" r="52" fill="#e9eef5" stroke="#c9d3e0" stroke-width="2"/><defs><clipPath id="jamlid"><circle cx="100" cy="100" r="48"/></clipPath></defs><g clip-path="url(#jamlid)"><path d="M48 52h104v96H48z" fill="#f5b316"/><path d="M48 64h104M48 88h104M48 112h104M48 136h104M60 52v96M84 52v96M108 52v96M132 52v96" stroke="#fde7a6" stroke-width="10"/></g><circle cx="100" cy="100" r="48" fill="none" stroke="#c98a00" stroke-width="2" stroke-dasharray="3 4"/><path d="M152 150l26 18" stroke="#c9ced8" stroke-width="7" stroke-linecap="round"/></svg>
+            <span class="ping" aria-hidden="true"></span><span class="lbl s">House favourite · sample</span>
+          </button>
+          <span class="illus">Illustration</span>
+        </div>
+      </div>
+      <div class="bnote paper" id="bnote" aria-live="polite">
+        <button class="x" aria-label="Close note"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <span class="chip chip-rec" id="bn-chip">From the B&amp;B</span>
+        <h3 id="bn-h">Breakfast, two ways</h3>
+        <p id="bn-p">A hearty Irish or continental breakfast. Tap a plate or cup on the table to read about it.</p>
+        <div class="foot"><span class="count" id="bn-c">5 things on the table</span><button class="btn btn-sm" id="bn-next">Next on the table →</button></div>
+      </div>
+      <div class="notes-list">
+        <dl>
+          <div data-note="irish" data-kind="rec"><dt>Irish breakfast</dt><dd>A hearty Irish breakfast is one of the two breakfasts here. The other is continental.</dd></div>
+          <div data-note="cont" data-kind="rec"><dt>Continental breakfast</dt><dd>The other choice: a continental breakfast. Irish or continental, as you prefer.</dd></div>
+          <div data-note="cup" data-kind="sample"><dt>Tea and coffee</dt><dd>Sample slot: the owner adds what's in the pot here.</dd></div>
+          <div data-note="menu" data-kind="sample"><dt>The breakfast menu</dt><dd>Sample slot: the full breakfast menu goes here, item by item.</dd></div>
+          <div data-note="jug" data-kind="sample"><dt>A house favourite</dt><dd>Sample slot: a line about anything special on the breakfast table goes here.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== THE PLACE ===================== -->
+<section class="sec place" id="place" aria-labelledby="place-h">
+  <div class="wrap place-grid">
+    <div>
+      <span class="eyebrow">The place</span>
+      <h2 id="place-h" class="sr">The place</h2>
+      <p class="quote" style="margin-top:18px">Tucked away in the countryside at the foot of the Slieve Foye mountain, just outside the idyllic Medieval village of Carlingford on the picturesque Cooley Peninsula</p>
+      <div class="facts">
+        <div class="fact paper"><span class="ic"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 24l8-10 5 5 6-9 9 14z" fill="#5e7aa0"/><path d="M2 27h28" stroke="#7fa857" stroke-width="3" stroke-linecap="round"/><circle cx="23" cy="8" r="3.5" fill="#f5b316"/></svg></span><div><b>Panoramic views</b><span>of the Mourne Mountains and Carlingford Lough</span></div></div>
+        <div class="fact paper"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#26324a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 9v7l5 3"/></svg></span><div><b>Just 90 minutes' drive</b><span>from Dublin and Belfast</span></div></div>
+        <div class="fact paper"><span class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#26324a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20l3-8h16l3 8v5H5z"/><circle cx="10" cy="25" r="2.5"/><circle cx="22" cy="25" r="2.5"/></svg></span><div><b>Just 20 minutes' drive</b><span>from Newry and Dundalk</span></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="gal" id="gal">
+        <button data-i="0"><img src="assets/ridge.webp" alt="Concept photo: a green mountain ridge with mist on the top" loading="lazy" width="1400" height="932"><span class="cap">Concept photo.</span></button>
+        <button data-i="1"><img src="assets/mist-fields.webp" alt="Concept photo: hedged fields with low mist in the valleys at dawn" loading="lazy" width="900" height="1012"><span class="cap">Concept photo.</span></button>
+        <button data-i="2"><img src="assets/eggs.webp" alt="Concept photo: a fried egg, toast and coffee seen from above" loading="lazy" width="1200" height="800"><span class="cap">Concept photo.</span></button>
+        <button data-i="3"><img src="assets/continental.webp" alt="Concept photo: a croissant, strawberries and coffee seen from above" loading="lazy" width="900" height="918"><span class="cap">Concept photo.</span></button>
+      </div>
+      <p class="gal-note">Stock concept photos, not Mourne View B&amp;B. Tap to enlarge. Your own photos would go here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== THINGS TO DO CHART ===================== -->
+<section class="sec todo" id="todo" aria-labelledby="todo-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Things to do</span>
+      <h2 id="todo-h">Around Carlingford, and further afield.</h2>
+      <p>Hill-walking, mountain biking, historical sightseeing and water sports on Carlingford Lough. Tap a ring to see what's near and how far the drive is.</p>
+    </div>
+    <div class="chart-grid">
+      <div>
+        <div class="chart" id="chart">
+          <svg viewBox="0 0 600 600" aria-hidden="true">
+            <defs><path id="r3" d="M300 300m-280 0a280 280 0 1 1 560 0"/><path id="r2" d="M300 300m-225 0a225 225 0 1 1 450 0"/><path id="r1" d="M300 300m-150 0a150 150 0 1 1 300 0"/></defs>
+            <circle cx="300" cy="300" r="299" fill="#d6dfeb"/>
+            <circle cx="300" cy="300" r="280" fill="none" stroke="#5e7aa0" stroke-width="2" stroke-dasharray="3 7"/>
+            <circle cx="300" cy="300" r="254" fill="#e3eaf2"/>
+            <circle cx="300" cy="300" r="225" fill="none" stroke="#5e7aa0" stroke-width="2" stroke-dasharray="3 7"/>
+            <circle cx="300" cy="300" r="190" fill="#e6efd9"/>
+            <circle cx="300" cy="300" r="150" fill="none" stroke="#4f7a3a" stroke-width="2" stroke-dasharray="3 7"/>
+            <circle cx="300" cy="300" r="70" fill="#fbf6ea"/>
+            <text font-family="Outfit, sans-serif" font-weight="600" font-size="15" letter-spacing="1.6" fill="#3d5478" dy="-8"><textPath href="#r3" startOffset="50%" text-anchor="middle">JUST 90 MINUTES' DRIVE</textPath></text>
+            <text font-family="Outfit, sans-serif" font-weight="600" font-size="15" letter-spacing="1.6" fill="#3d5478" dy="-8"><textPath href="#r2" startOffset="50%" text-anchor="middle">JUST 20 MINUTES' DRIVE</textPath></text>
+            <text font-family="Outfit, sans-serif" font-weight="600" font-size="14" letter-spacing="1.4" fill="#3b5d27" dy="-8"><textPath href="#r1" startOffset="50%" text-anchor="middle">THINGS TO DO, CARLINGFORD</textPath></text>
+            <circle cx="300" cy="286" r="13" fill="#f5b316"/><path d="M280 296l9-9 7 6 7-8 15 12" fill="none" stroke="#5e7aa0" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+            <text x="300" y="322" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="15" fill="#26324a">Mourne View</text>
+            <text x="300" y="339" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="500" font-size="11.5" fill="#5b6478">foot of Slieve Foye</text>
+          </svg>
+          <button class="pt" style="left:25%;top:50%" data-c="walk" aria-pressed="false"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#26324a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-10 4 5 3-4 5 9z"/><path d="M14 6a1.5 1.5 0 1 0 0-.1"/></svg></span><span class="nm">Hill-walking</span></button>
+          <button class="pt" style="left:75%;top:50%" data-c="bike" aria-pressed="false"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#26324a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-7h6l2 7M10 9l3 7h-3M14 6h3"/></svg></span><span class="nm">Mountain biking</span></button>
+          <button class="pt" style="left:37.5%;top:71.7%" data-c="hist" aria-pressed="false"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#26324a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V8h2V5h2v3h2V5h2v3h2V5h2v3h2v13z"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></svg></span><span class="nm">Historical sightseeing</span></button>
+          <button class="pt" style="left:62.5%;top:71.7%" data-c="water" aria-pressed="false"><span class="disc"><svg viewBox="0 0 24 24" fill="none" stroke="#26324a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12H5zM12 6l6 9h-6"/><path d="M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg></span><span class="nm">Water sports</span></button>
+          <button class="pt town" style="left:19.3%;top:28.5%" data-c="dundalk" aria-pressed="false"><span class="disc">Dundalk</span></button>
+          <button class="pt town" style="left:80.7%;top:28.5%" data-c="newry" aria-pressed="false"><span class="disc">Newry</span></button>
+          <button class="pt town" style="left:14.3%;top:80%" data-c="dublin" aria-pressed="false"><span class="disc">Dublin</span></button>
+          <button class="pt town" style="left:85.7%;top:80%" data-c="belfast" aria-pressed="false"><span class="disc">Belfast</span></button>
+        </div>
+        <p class="chart-note">Chart, not a map: rings show drive time only, not direction or distance.</p>
+      </div>
+      <div>
+        <div class="cdetail paper" id="cdetail" aria-live="polite">
+          <div class="big" id="cd-i"></div>
+          <span class="chip chip-rec kind" id="cd-k">Things to do</span>
+          <h3 id="cd-h">Hill-walking</h3>
+          <p id="cd-p"></p>
+          <div class="row"><a class="btn btn-yolk" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Ask us when you call</a><button class="btn" id="cd-next">Next →</button></div>
+        </div>
+        <div class="cl-list paper" style="padding:22px">
+          <ul data-list>
+            <li data-c="walk" data-k="Things to do" data-t="Hill-walking">Hill-walking. The B&amp;B sits at the foot of the Slieve Foye mountain.</li>
+            <li data-c="bike" data-k="Things to do" data-t="Mountain biking">Mountain biking, one of the things to do around Carlingford.</li>
+            <li data-c="hist" data-k="Things to do" data-t="Historical sightseeing">Historical sightseeing. We're just outside the medieval village of Carlingford.</li>
+            <li data-c="water" data-k="Things to do" data-t="Water sports">Water sports on Carlingford Lough.</li>
+            <li data-c="newry" data-k="20 minutes' drive" data-t="Newry">Newry is just 20 minutes' drive.</li>
+            <li data-c="dundalk" data-k="20 minutes' drive" data-t="Dundalk">Dundalk is just 20 minutes' drive.</li>
+            <li data-c="belfast" data-k="90 minutes' drive" data-t="Belfast">Belfast is just 90 minutes' drive.</li>
+            <li data-c="dublin" data-k="90 minutes' drive" data-t="Dublin">Dublin is just 90 minutes' drive.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PLAN A STAY ===================== -->
+<section class="sec" id="plan" aria-labelledby="plan-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Plan a stay</span>
+      <h2 id="plan-h">For bookings, please telephone us.</h2>
+      <p>Bookings are taken by telephone. If you'd rather write first, three taps below will write the email for you.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="calls">
+        <div class="callcard main paper">
+          <span class="k">Telephone</span>
+          <a class="v" href="tel:+353429373551">+353 (0) 42 9373551</a>
+          <div class="acts"><a class="btn btn-ink btn-sm" href="tel:+353429373551">Call</a><button class="copy" data-copy="+353 (0) 42 9373551">Copy</button></div>
+        </div>
+        <div class="callcard paper">
+          <span class="k">Mobile</span>
+          <a class="v" href="tel:+353868661262">+353 (0)868661262</a>
+          <div class="acts"><a class="btn btn-sm" href="tel:+353868661262">Call</a><button class="copy" data-copy="+353 (0)868661262">Copy</button></div>
+        </div>
+        <div class="callcard paper">
+          <span class="k">Email</span>
+          <a class="v e" href="mailto:mourneviewcarlingford@gmail.com">mourneviewcarlingford@gmail.com</a>
+          <div class="acts"><a class="btn btn-sm" href="mailto:mourneviewcarlingford@gmail.com">Email</a><button class="copy" data-copy="mourneviewcarlingford@gmail.com">Copy</button></div>
+        </div>
+      </div>
+      <div class="helper paper" id="helper">
+        <div class="helper-ui">
+          <div class="steps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+          <div class="step" data-step="0">
+            <h3>How many nights?</h3>
+            <div class="opts" data-key="nights">
+              <button class="opt" aria-pressed="false">1 night</button><button class="opt" aria-pressed="false">2 nights</button><button class="opt" aria-pressed="false">3 nights</button><button class="opt" aria-pressed="false">4 nights</button><button class="opt" aria-pressed="false">5 or more nights</button><button class="opt" aria-pressed="false">Not sure yet</button>
+            </div>
+          </div>
+          <div class="step" data-step="1" hidden>
+            <h3>How many guests?</h3>
+            <div class="opts" data-key="guests">
+              <button class="opt" aria-pressed="false">1 guest</button><button class="opt" aria-pressed="false">2 guests</button><button class="opt" aria-pressed="false">3 guests</button><button class="opt" aria-pressed="false">4 guests</button><button class="opt" aria-pressed="false">5 or more guests</button><button class="opt" aria-pressed="false">2 adults and children</button>
+            </div>
+          </div>
+          <div class="step" data-step="2" hidden>
+            <h3>What time of year?</h3>
+            <div class="opts months" data-key="when">
+              <button class="opt" aria-pressed="false">January</button><button class="opt" aria-pressed="false">February</button><button class="opt" aria-pressed="false">March</button><button class="opt" aria-pressed="false">April</button><button class="opt" aria-pressed="false">May</button><button class="opt" aria-pressed="false">June</button><button class="opt" aria-pressed="false">July</button><button class="opt" aria-pressed="false">August</button><button class="opt" aria-pressed="false">September</button><button class="opt" aria-pressed="false">October</button><button class="opt" aria-pressed="false">November</button><button class="opt" aria-pressed="false">December</button><button class="opt" aria-pressed="false">Not sure yet</button>
+            </div>
+          </div>
+          <div class="step result" data-step="3" hidden>
+            <h3>Your enquiry is ready.</h3>
+            <pre class="msg" id="msg"></pre>
+            <div class="row">
+              <a class="btn btn-yolk" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call to book instead</a>
+              <a class="btn btn-ink" id="mailgo" href="mailto:mourneviewcarlingford@gmail.com">Open in my email app</a>
+              <button class="btn" id="copymsg">Copy message</button>
+            </div>
+            <p class="small">This opens your own email app. Nothing is sent or stored by this page.</p>
+          </div>
+          <div class="step-nav"><button class="link-btn" id="back" hidden>← Back</button><button class="link-btn" id="restart" hidden>Start over</button></div>
+        </div>
+        <div class="helper-fallback">
+          <h3 style="font-size:26px;margin:0 0 10px">Ask about a stay</h3>
+          <p>Telephone <a href="tel:+353429373551">+353 (0) 42 9373551</a>, mobile <a href="tel:+353868661262">+353 (0)868661262</a>, or email <a href="mailto:mourneviewcarlingford@gmail.com">mourneviewcarlingford@gmail.com</a> with your nights, guests and time of year.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FIND US ===================== -->
+<section class="sec find" id="find" aria-labelledby="find-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Find us</span>
+      <h2 id="find-h">Just outside Carlingford.</h2>
+    </div>
+    <div class="find-grid">
+      <div class="addr paper">
+        <address>Mourne View B<span class="amp">&amp;</span>B<br>Belmont, Crossalaney Road<br>Carlingford, Co. Louth<br>A91 E7WK</address>
+        <ul>
+          <li>At the foot of the Slieve Foye mountain, on the Cooley Peninsula</li>
+          <li>Just 90 minutes' drive from Dublin and Belfast</li>
+          <li>Just 20 minutes' drive from Newry and Dundalk</li>
+        </ul>
+        <div class="row">
+          <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Mourne+View+B%26B+Carlingford" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn" href="tel:+353429373551">Call us</a>
+        </div>
+      </div>
+      <div class="mapbox paper" id="mapbox">
+        <div class="map-cover">
+          <svg class="bgsvg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="420" fill="#dfe7f1"/><path d="M0 230c90-30 170-10 260-30s180-60 340-40v260H0z" fill="#a8cbe1"/><path d="M0 300c120-40 240-20 360-30s160-20 240-10v160H0z" fill="#98bd68"/><path d="M0 200c60-60 110-90 170-60 40 20 70-40 120-30 60 12 90-30 160-20 60 10 110 40 150 40v40H0z" fill="#86a0c4"/></svg>
+          <div class="inner">
+            <button class="btn btn-yolk" id="showmap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Show map</button>
+            <p>The map loads from Google only when you tap. Background is an illustration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="sec" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Questions</span><h2 id="faq-h">Before you ring.</h2></div>
+    <div class="faq-list">
+      <details class="q"><summary>How do I book?</summary><div class="a"><p>For bookings, please telephone us on <a href="tel:+353429373551">+353 (0) 42 9373551</a> or mobile <a href="tel:+353868661262">+353 (0)868661262</a>. You can also email <a href="mailto:mourneviewcarlingford@gmail.com">mourneviewcarlingford@gmail.com</a>.</p></div></details>
+      <details class="q"><summary>What's for breakfast?</summary><div class="a"><p>A hearty Irish or continental breakfast.</p></div></details>
+      <details class="q"><summary>Where exactly are you?</summary><div class="a"><p>Belmont, Crossalaney Road, Carlingford, Co. Louth A91 E7WK: in the countryside at the foot of the Slieve Foye mountain, just outside the medieval village of Carlingford on the Cooley Peninsula.</p></div></details>
+      <details class="q"><summary>How far is it from Dublin or Belfast?</summary><div class="a"><p>Just 90 minutes' drive from Dublin and Belfast, and just 20 minutes' drive from Newry and Dundalk.</p></div></details>
+      <details class="q"><summary>What is there to do nearby?</summary><div class="a"><p>Hill-walking, mountain biking, historical sightseeing and water sports on Carlingford Lough.</p></div></details>
+      <details class="q"><summary>Rooms, rates, dates and children?</summary><div class="a"><p>Please ask us: call <a href="tel:+353429373551">+353 (0) 42 9373551</a> or email, and we'll tell you what's available.</p></div></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h2>Mourne View B<span class="amp">&amp;</span>B</h2><p>Farmhouse B&amp;B at the foot of Slieve Foye, just outside Carlingford, Co. Louth.</p></div>
+      <ul><li>Belmont, Crossalaney Road</li><li>Carlingford, Co. Louth A91 E7WK</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Mourne+View+B%26B+Carlingford" target="_blank" rel="noopener">Get directions</a></li></ul>
+      <ul><li>Telephone <a href="tel:+353429373551">+353 (0) 42 9373551</a></li><li>Mobile <a href="tel:+353868661262">+353 (0)868661262</a></li><li><a href="mailto:mourneviewcarlingford@gmail.com">mourneviewcarlingford@gmail.com</a></li></ul>
+    </div>
+    <div class="legal">
+      <span>Concept redesign by Jeig Torio · not the business's official website</span>
+      <span>Photos are stock concept placeholders (Pexels), not Mourne View B&amp;B. The paper-cut landscape, the breakfast table, the chart and the map background are concept illustrations.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="sbar" aria-label="Quick contact">
+  <a class="c" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call to book</a>
+  <a href="mailto:mourneviewcarlingford@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+  <a href="#plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Plan</a>
+</nav>
+<div class="pill" aria-label="Quick contact">
+  <a class="c" href="tel:+353429373551"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+353 (0) 42 9373551</a>
+  <a href="#plan">Plan a stay</a>
+</div>
+
+<div id="lb" hidden></div>
+
+<script>
+(function(){
+"use strict";
+var root=document.documentElement, motion=root.classList.contains('motion');
+var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var clamp=function(v,a,b){return Math.min(b,Math.max(a,v))}, ease=function(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2};
+
+/* header height */
+var header=$('header.top'), ribbon=$('.ribbon');
+function setHH(){root.style.setProperty('--hh',header.offsetHeight+'px')}
+setHH(); addEventListener('resize',setHH);
+
+/* menu */
+var mb=$('.menu-btn'), nav=$('#nav');
+mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')});
+$$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
+
+/* copy helper */
+function copyText(t,btn){
+  function done(){if(!btn)return;var o=btn.dataset.label||btn.textContent;btn.dataset.label=o;btn.textContent='Copied';btn.classList.add('done');setTimeout(function(){btn.textContent=o;btn.classList.remove('done')},1600)}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,function(){fb()})}else fb();
+  function fb(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
+}
+$$('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copyText(b.dataset.copy,b)})});
+
+/* ===== stage ===== */
+var stage=$('#stage'), scene=$('#scene'), table=$('.table'), card=$('.hero-card'), cap=$('.caption'), mists=$('.mists'), skyDay=$('.sky-day'), track=$$('.track span'), hint=$('.hint'), glow=$('.glow'), birds=$('.birds');
+var layers=[];
+$$('svg.L',scene).forEach(function(svg){
+  var d=parseFloat(svg.dataset.d)||0, dx=parseFloat(svg.dataset.x)||0;
+  if(svg.classList.contains('sun')){layers.push({sun:svg});return}
+  var c=svg.cloneNode(true); c.classList.add('dawn');
+  $$('[data-dawn],[data-dawn-s]',c).forEach(function(el){
+    var v=el.getAttribute('data-dawn'), s=el.getAttribute('data-dawn-s');
+    if(v==='none'){el.parentNode.removeChild(el);return}
+    if(v&&el.getAttribute('fill')!=='none')el.setAttribute('fill',v);
+    if(s)el.setAttribute('stroke',s);
+  });
+  $$('g[data-dawn-s]',c).forEach(function(g){g.setAttribute('stroke',g.getAttribute('data-dawn-s'))});
+  svg.parentNode.insertBefore(c,svg);
+  layers.push({day:svg,dawn:c,d:d,dx:dx});
+});
+var sunEl=layers.filter(function(l){return l.sun})[0];
+var lastP=-1, ticking=false;
+function stageP(){var r=stage.getBoundingClientRect();var span=stage.offsetHeight-(innerHeight-header.offsetHeight);return span>0?clamp(-(r.top-header.offsetHeight)/span,0,1):0}
+function render(p){
+  var t=ease(clamp(p/0.6,0,1)), k=ease(clamp((p-0.64)/0.3,0,1));
+  skyDay.style.opacity=t; glow.style.opacity=1-t; birds.style.opacity=clamp((t-.4)/.4,0,1)*.8;
+  layers.forEach(function(l){
+    if(l.sun){l.sun.style.transform='translate3d(0,'+((1-t)*21)+'%,0)';return}
+    var tr='translate3d('+(l.dx*t)+'%,'+(l.d*t*5)+'%,0)';
+    l.day.style.transform=tr;l.dawn.style.transform=tr;l.day.style.opacity=t;
+  });
+  mists.style.opacity=clamp(1-t*1.15,0,1);
+  mists.style.transform='translate3d('+(-t*7)+'%,'+(t*2)+'%,0)';
+  var cp=clamp((p-0.16)/0.2,0,1);
+  card.style.opacity=1-cp; card.style.transform='translate3d(0,'+(-cp*40)+'px,0)'; card.style.visibility=cp>=1?'hidden':'visible';
+  var ci=clamp((p-0.34)/0.1,0,1)*(1-clamp((p-0.6)/0.08,0,1));
+  cap.style.opacity=ci; cap.style.transform='translate3d(-50%,'+((1-ci)*14)+'px,0)';
+  hint.style.opacity=1-clamp(p/0.06,0,1);
+  scene.style.transform=k>0?'perspective(1400px) translate3d(0,'+(-k*62)+'%,0) rotateX('+(k*38)+'deg)':'';
+  scene.style.opacity=1-clamp((k-0.55)/0.45,0,1);
+  table.style.transform=k<1?'perspective(1400px) translate3d(0,'+((1-k)*100)+'%,0) rotateX('+((1-k)*-34)+'deg)':'none';
+  table.style.visibility=k<=0?'hidden':'visible';
+  table.classList.toggle('live',k>.9);
+  var ph=p<0.3?0:(k<0.5?1:2);
+  track.forEach(function(s,i){s.classList.toggle('on',i===ph)});
+}
+function onScroll(){
+  if(ticking)return;ticking=true;
+  requestAnimationFrame(function(){ticking=false;
+    var h=document.documentElement.scrollHeight-innerHeight; $('.progress').style.transform='scaleX('+(h>0?scrollY/h:0)+')';
+    if(motion){var p=stageP(); if(Math.abs(p-lastP)>0.0005){lastP=p;render(p)}}
+    var past=stage.getBoundingClientRect().bottom<innerHeight*0.6; $('.pill').classList.toggle('show',past);
+  });
+}
+if(motion){render(0)}else{skyDay.style.opacity=1;layers.forEach(function(l){if(l.day)l.day.style.opacity=1})}
+addEventListener('scroll',onScroll,{passive:true}); addEventListener('resize',function(){lastP=-1;onScroll()}); onScroll();
+/* pause mist drift when stage offscreen */
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){$$('.mist,.birds').forEach(function(m){m.style.animationPlayState=e.isIntersecting?'running':'paused'})})}).observe(stage)}
+document.addEventListener('visibilitychange',function(){$$('.mist,.birds').forEach(function(m){m.style.animationPlayState=document.hidden?'paused':'running'})});
+
+/* ===== breakfast table ===== */
+var notes={}, order=[];
+$$('.notes-list [data-note]').forEach(function(n){var k=n.dataset.note;order.push(k);notes[k]={t:$('dt',n).textContent,b:$('dd',n).textContent,kind:n.dataset.kind}});
+var bnote=$('#bnote'), cur=-1, dishes=$$('.dish');
+function showNote(k,focusFromKey){
+  cur=order.indexOf(k); var n=notes[k];
+  dishes.forEach(function(d){d.setAttribute('aria-pressed',d.dataset.k===k?'true':'false')});
+  var chip=$('#bn-chip'); chip.className='chip '+(n.kind==='rec'?'chip-rec':'chip-sample'); chip.textContent=n.kind==='rec'?'From the B&B':'Sample slot for the owner';
+  $('#bn-h').textContent=n.t; $('#bn-p').textContent=n.b; $('#bn-c').textContent=(cur+1)+' of '+order.length;
+  bnote.classList.add('show');
+}
+dishes.forEach(function(d){d.addEventListener('click',function(){showNote(d.dataset.k)})});
+$('#bn-next').addEventListener('click',function(){var k=order[(cur+1)%order.length];showNote(k);var d=$('.dish[data-k="'+k+'"]');if(d)d.focus({preventScroll:true})});
+$('.bnote .x').addEventListener('click',function(){bnote.classList.remove('show');dishes.forEach(function(d){d.setAttribute('aria-pressed','false')})});
+
+/* ===== chart ===== */
+var icons={}; $$('.pt').forEach(function(b){var s=$('.disc svg',b);icons[b.dataset.c]=s?s.outerHTML:null});
+var townIcon='<svg viewBox="0 0 24 24" fill="none" stroke="#26324a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17l3-8h8l3 8v3H5z"/><circle cx="8.5" cy="20" r="1.5"/><circle cx="15.5" cy="20" r="1.5"/></svg>';
+var items=$$('[data-list] li').map(function(li){return {c:li.dataset.c,k:li.dataset.k,t:li.dataset.t,b:li.textContent}});
+var ci=0;
+function showC(i){
+  ci=(i+items.length)%items.length; var it=items[ci];
+  $$('.pt').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===it.c?'true':'false')});
+  $('#cd-i').innerHTML=icons[it.c]||townIcon; var kc=$('#cd-k'); kc.textContent=it.k; kc.className='chip kind '+(it.k==='Things to do'?'chip-rec':'chip-sample');
+  if(it.k!=='Things to do'){kc.className='chip kind';kc.style.background='#dfe7f1';kc.style.color='#3d5478'}else{kc.style.background='';kc.style.color=''}
+  $('#cd-h').textContent=it.t; $('#cd-p').textContent=it.b;
+}
+$$('.pt').forEach(function(b){b.addEventListener('click',function(){for(var i=0;i<items.length;i++)if(items[i].c===b.dataset.c)showC(i)})});
+$('#cd-next').addEventListener('click',function(){showC(ci+1)});
+showC(0);
+
+/* ===== helper ===== */
+var picks={}, stepIdx=0, steps=$$('.helper .step'), bars=$$('.steps i');
+function go(i){stepIdx=i;steps.forEach(function(s,j){s.hidden=j!==i});bars.forEach(function(b,j){b.classList.toggle('on',j<=i)});$('#back').hidden=i===0;$('#restart').hidden=i===0;if(i===3)compose()}
+$$('.helper .opts').forEach(function(g){
+  $$('.opt',g).forEach(function(o){o.addEventListener('click',function(){
+    $$('.opt',g).forEach(function(x){x.setAttribute('aria-pressed','false')});o.setAttribute('aria-pressed','true');
+    picks[g.dataset.key]=o.textContent; var si=+g.closest('.step').dataset.step; setTimeout(function(){go(si+1);var f=$('.step:not([hidden]) .opt, .step:not([hidden]) .btn',$('#helper'));if(f)f.focus({preventScroll:true})},160);
+  })});
+});
+$('#back').addEventListener('click',function(){go(Math.max(0,stepIdx-1))});
+$('#restart').addEventListener('click',function(){picks={};$$('.helper .opt').forEach(function(x){x.setAttribute('aria-pressed','false')});go(0)});
+function compose(){
+  var n=picks.nights||'Not sure yet', g=picks.guests||'Not sure yet', w=picks.when||'Not sure yet';
+  var subj='Stay enquiry: '+(n==='Not sure yet'?'nights to be decided':n)+', '+g+', '+(w==='Not sure yet'?'dates to be decided':w);
+  var body='Hello,\n\nI would like to ask about a stay at Mourne View B&B.\n\nNights: '+n+'\nGuests: '+g+'\nTime of year: '+w+'\n\nCould you let me know if you have a room, and the best way to book?\n\nThank you.';
+  $('#msg').textContent='To: mourneviewcarlingford@gmail.com\nSubject: '+subj+'\n\n'+body;
+  $('#mailgo').href='mailto:mourneviewcarlingford@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+  $('#copymsg').onclick=function(){copyText('Subject: '+subj+'\n\n'+body,$('#copymsg'))};
+}
+
+/* ===== map ===== */
+$('#showmap').addEventListener('click',function(){
+  var f=document.createElement('iframe'); f.src='https://www.google.com/maps?q=Mourne+View+B%26B+Carlingford&output=embed'; f.title='Map: Mourne View B&B, Carlingford'; f.loading='lazy'; f.referrerPolicy='no-referrer-when-downgrade';
+  var box=$('#mapbox'); $('.map-cover',box).remove(); box.appendChild(f);
+});
+
+/* ===== lightbox ===== */
+var imgs=$$('#gal button'), lb=$('#lb'), li=0, lastFocus=null;
+lb.className='lbx'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true'); lb.setAttribute('aria-label','Concept photos');
+lb.innerHTML='<div class="lb-in"><img alt=""><p class="lb-cap"></p></div><button class="lb-b lb-x" aria-label="Close">×</button><button class="lb-b lb-p" aria-label="Previous photo">‹</button><button class="lb-b lb-n" aria-label="Next photo">›</button>';
+var st=document.createElement('style'); st.textContent='.lbx{position:fixed;inset:0;z-index:100;background:rgba(24,31,47,.92);display:grid;place-items:center;padding:60px 16px}.lbx[hidden]{display:none}.lb-in{max-width:min(1100px,100%);display:grid;gap:10px;justify-items:center}.lb-in img{max-height:76vh;width:auto;border-radius:12px}.lb-cap{color:#fbf6ea;margin:0;font:500 14px/1.4 Outfit,sans-serif;text-align:center}.lb-b{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:#fbf6ea;color:#26324a;font:500 30px/1 Outfit,sans-serif;display:grid;place-items:center}.lb-x{top:14px;right:14px}.lb-p{left:14px;top:50%;margin-top:-26px}.lb-n{right:14px;top:50%;margin-top:-26px}@media(max-width:640px){.lb-p,.lb-n{top:auto;bottom:18px;margin:0}}';
+document.head.appendChild(st);
+function lbShow(i){li=(i+imgs.length)%imgs.length;var im=$('img',imgs[li]);var L=$('.lb-in img',lb);L.src=im.src;L.alt=im.alt;$('.lb-cap',lb).textContent='Concept photo. '+im.alt.replace(/^Concept photo: /,'').replace(/^./,function(c){return c.toUpperCase()})+'.'}
+function lbOpen(i){lastFocus=document.activeElement;lbShow(i);lb.hidden=false;document.body.style.overflow='hidden';$('.lb-x',lb).focus()}
+function lbClose(){lb.hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+imgs.forEach(function(b,i){b.addEventListener('click',function(){lbOpen(i)})});
+$('.lb-x',lb).addEventListener('click',lbClose);$('.lb-p',lb).addEventListener('click',function(){lbShow(li-1)});$('.lb-n',lb).addEventListener('click',function(){lbShow(li+1)});
+lb.addEventListener('click',function(e){if(e.target===lb)lbClose()});
+addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')lbClose();else if(e.key==='ArrowRight')lbShow(li+1);else if(e.key==='ArrowLeft')lbShow(li-1);else if(e.key==='Tab'){var f=$$('.lb-b',lb);var a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)lbShow(li+(dx<0?1:-1));sx=null});
+})();
+</script>
+</body>
+</html>
